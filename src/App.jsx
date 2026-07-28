@@ -70,7 +70,7 @@ function ProfileCard() {
       </div>
       <div className="university-card">
         <div className="seal"></div>
-        <div className="uni-text">A<br /><span>UNIVERSITY</span></div>
+        <div className="uni-text">CHITKARA<br /><span>UNIVERSITY</span></div>
       </div>
     </section>
   );
